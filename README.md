@@ -1,5 +1,9 @@
 # Customer360 Intelligence Platform
 
+**[Try the interactive Customer360 demo](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360)**
+
+Filter by market and customer segment to explore monthly sales and churn risk. The demo opens directly in your browser.
+
 A production-oriented customer analytics platform that unifies CRM, transaction, marketing, product, and support data into a governed Customer 360 layer. It delivers executive KPIs, segmentation, lifetime value, churn risk, revenue forecasts, cohort analysis, and explainable next-best actions through FastAPI and Streamlit.
 
 ## Dashboard screenshots
@@ -14,9 +18,9 @@ See the executive overview and churn analysis right away. Both screenshots use t
 
 ![Customer360 churn dashboard showing high-risk customers and risk scores](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360-churn.jpg)
 
-[Open the screenshot gallery](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360) · [Try the live Streamlit dashboard](https://customer360-intelligence-platform.streamlit.app/)
+[Open the full Streamlit dashboard](https://customer360-intelligence-platform.streamlit.app/)
 
-The interactive Streamlit dashboard may take a moment to wake up.
+The full Streamlit dashboard may take a moment to wake up.
 
 ## What it delivers
 
