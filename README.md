@@ -2,11 +2,21 @@
 
 A production-oriented customer analytics platform that unifies CRM, transaction, marketing, product, and support data into a governed Customer 360 layer. It delivers executive KPIs, segmentation, lifetime value, churn risk, revenue forecasts, cohort analysis, and explainable next-best actions through FastAPI and Streamlit.
 
-## Live application
+## Dashboard screenshots
 
-**Streamlit dashboard:** https://customer360-intelligence-platform.streamlit.app
+See the executive overview and churn analysis right away. Both screenshots use the bundled UCI Online Retail II dataset.
 
-**GitHub repository:** https://github.com/Aakanshak/Customer360-Intelligence-Platform
+### Executive overview
+
+![Customer360 executive dashboard showing customer count, revenue and retention](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360-overview.jpg)
+
+### Churn analytics
+
+![Customer360 churn dashboard showing high-risk customers and risk scores](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360-churn.jpg)
+
+[Open the screenshot gallery](https://aakansha-kansal-portfolio.miet-7539.chatgpt.site/customer360) · [Try the live Streamlit dashboard](https://customer360-intelligence-platform.streamlit.app/)
+
+The interactive Streamlit dashboard may take a moment to wake up.
 
 ## What it delivers
 
@@ -213,5 +223,3 @@ notebooks/     Exploration workspace
 - [Data dictionary](docs/data_dictionary/data-dictionary.md)
 - [Power BI integration](docs/power-bi-integration.md)
 - [Complete interview preparation guide](docs/interview-preparation-guide.md)
-
-Screenshot placeholders can be added under `docs/screenshots/` after deployment.
